@@ -1,4 +1,5 @@
 # Hexapod 16
+- Petar Crnjak - https://github.com/PCrnjak/3D-printed-Hexapod
 - smallptsai - https://www.thingiverse.com/thing:3270159
 - Mwilmar - https://www.thingiverse.com/thing:3130196
 - Mwilmar - https://www.thingiverse.com/thing:3843080
@@ -30,7 +31,6 @@
 # Arm 
 - MeArm 3.0[Lazercut] - https://www.thingiverse.com/thing:3420797
 - MeArm 1.0 - https://www.thingiverse.com/thing:993759
-
 
 # Others
 - Cat: by Manic3dPrint - https://www.thingiverse.com/thing:3384371
