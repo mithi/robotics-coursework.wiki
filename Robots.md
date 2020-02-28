@@ -15,17 +15,23 @@
 # Quadruped 12
 - Manic3dPrint (Spidey) - https://www.thingiverse.com/thing:3099712
 - Mwilmar - https://www.thingiverse.com/thing:3122758
+- Regishsu - https://www.thingiverse.com/thing:2204279
 
 # Quadruped 8
 - Manic3dPrint (MiniKameMK2) - https://www.thingiverse.com/thing:2872978
+- VellemanforMakers (allbot) - https://www.thingiverse.com/thing:1434665
+- MePed [Lazercut] - https://www.thingiverse.com/thing:1814922
+ - Regishsu - https://www.thingiverse.com/thing:2354283
 
 # Biped 
-- 
+- https://www.instructables.com/id/BONES-the-Humanoid-Robot/
+- AiFrame Apollo - https://www.thingiverse.com/thing:578900
 
 # Arm 
--
+- MeArm 3.0[Lazercut] - https://www.thingiverse.com/thing:3420797
+- MeArm 1.0 - https://www.thingiverse.com/thing:993759
+
 
 # Others
 - Cat: by Manic3dPrint - https://www.thingiverse.com/thing:3384371
-- Lizard: 
-- Stegosaurus: 
+- Stegosaurus: https://www.instructables.com/id/STEGObot-Stegosaurus-Robot/
