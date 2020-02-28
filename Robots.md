@@ -35,3 +35,7 @@
 # Others
 - Cat: by Manic3dPrint - https://www.thingiverse.com/thing:3384371
 - Stegosaurus: https://www.instructables.com/id/STEGObot-Stegosaurus-Robot/
+
+# Lazercut 
+- https://www.adeept.com/learn/
+- https://www.sunfounder.com/learn
