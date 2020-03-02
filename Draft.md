@@ -1,3 +1,6 @@
+# Youtube
+- Erik Lely: https://www.youtube.com/user/eriklely/videos
+
 # Favorite Makers
 - https://www.thingiverse.com/manic-3d-print/about
 
