@@ -23,6 +23,8 @@
 - VellemanforMakers (allbot) - https://www.thingiverse.com/thing:1434665
 - MePed [Lazercut] - https://www.thingiverse.com/thing:1814922
  - Regishsu - https://www.thingiverse.com/thing:2354283
+- Quadbot Josh Elijah- https://www.instructables.com/id/How-to-Make-the-QuadBot/
+- Q1 Lite https://www.thingiverse.com/thing:4149143
 
 # Biped 
 - https://www.instructables.com/id/BONES-the-Humanoid-Robot/
