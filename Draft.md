@@ -1,11 +1,15 @@
 # Misc
 - m5stackv camera - https://docs.m5stack.com/#/en/core/m5stickv
 - https://docs.m5stack.com/#/en/related_documents/M5StickV-Maixpy
+- Formula Pi - https://www.formulapi.com/
 
 # Youtube
 - Erik Lely: https://www.youtube.com/user/eriklely/videos
 - Eiro robot: https://www.thingiverse.com/thing:2810029
 - Jared Owen: https://www.youtube.com/user/captainranic/ (how things work)
+-  Simone Giertz
+ Making a paper shredder that looks like a brain https://www.youtube.com/watch?v=AjEDvKFs_78&t=214s
+-  Christoph Laimer 3d-printed Halbach Motor - Building Instructions https://www.youtube.com/watch?v=YsSm65DAcCg
 
 # Favorite Makers
 - https://www.thingiverse.com/manic-3d-print/about
